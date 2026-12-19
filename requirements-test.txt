@@ -7,5 +7,5 @@
 # and installs the mypy and hypothesis below. Hypothesis (the property tests) is not among what
 # pytest-homeassistant-custom-component pins, so it is pinned here on its own.
 pytest-homeassistant-custom-component==0.13.375
-mypy==2.4.1
-hypothesis==6.173.3
+mypy==2.5.0
+hypothesis==6.177.0
