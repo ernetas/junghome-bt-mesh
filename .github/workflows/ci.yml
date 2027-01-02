@@ -76,7 +76,7 @@ jobs:
       - name: Workflow security (zizmor)
         # Template injection, credentials left in the checkout, unpinned actions or images, excessive permissions.
         # Offline: no repository token for the audits that would query GitHub. Every finding fails the job.
-        uses: docker://ghcr.io/zizmorcore/zizmor:1.33.1@sha256:ecd3ffe6158de1322e05a044ed43749bee12b1dccb7e1a7859bc6ac4b2a1c516
+        uses: docker://ghcr.io/zizmorcore/zizmor:1.34.0@sha256:7f345fd799c6c70a228d2e32e36cd5cf679fd622bc4431bc9cd8a8c02cda27c3
         with:
           args: --offline .
 
@@ -295,7 +295,7 @@ jobs:
       - name: hassfest
         # No release tags since 2020; pinned to the master commit (Renovate moves the SHA along the
         # repository's default branch, which is master there).
-        uses: home-assistant/actions/hassfest@9e9565e68f5a70d874202871f4c4064d23814235 # master
+        uses: home-assistant/actions/hassfest@b379f2a9b424a9f96f6a40905d6c60cf5dae277b # master
       - name: HACS validation
         # hacs/action is a one-line wrapper (action.yml) around the docker image ghcr.io/hacs/action:main, so pinning
         # the wrapper's commit pins nothing that runs and the image would be pulled by its moving tag with the
